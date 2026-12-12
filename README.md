@@ -5,7 +5,7 @@
 Marbia Sohail · Mubashra Bibi
 CS-878 Deep Learning, Fall 2026 · School of Electrical Engineering and Computer Science (SEECS), NUST, Islamabad
 
-📄 Paper: [`paper/CS878_Research_Paper.pdf`](paper/CS878_Research_Paper.pdf)
+📄 Paper: [`paper/CS878_Research_Paper_.pdf`](paper/CS878_Research_Paper_.pdf)
 
 ---
 
