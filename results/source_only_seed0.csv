@@ -1,0 +1,6 @@
+backbone,model,accuracy,ece,diversity_D
+ImageNet ViT-B,B0 single model (mean of 5),87.05,5.32,
+ImageNet ViT-B,B1 seed-only ensemble,87.35,4.26,0.022
+ImageNet ViT-B,Stain-diverse ensemble,88.53,2.06,0.040
+Phikon,Seed-only ensemble,90.61,2.4,0.018
+Phikon,Stain-diverse ensemble,92.41,1.4,

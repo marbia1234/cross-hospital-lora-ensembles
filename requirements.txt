@@ -1,0 +1,11 @@
+torch>=2.1
+torchvision
+transformers>=4.40
+peft>=0.10
+datasets>=2.18
+wilds>=2.0
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow

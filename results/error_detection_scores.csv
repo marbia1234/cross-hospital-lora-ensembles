@@ -1,0 +1,5 @@
+score,auroc,missed_tumours_in_top10pct,accuracy_if_10pct_referred
+Ensemble mutual information,0.777,30.6,90.3
+Entropy / confidence,0.802,32.8,90.7
+Stain-view (one model),0.839,48.0,92.6
+Stain-view (ensemble),0.851,52.8,93.2

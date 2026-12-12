@@ -1,0 +1,7 @@
+method,acc_before,acc_after,patches_fixed,patches_broken
+B2 single-model confidence,87.35,80.95,45,1325
+B4 naive ensemble,87.35,83.11,49,898
+Seed-only + cross-teaching,87.35,82.92,48,934
+B4 with mutual information,87.35,86.39,118,311
+Stain-diverse + cross-teaching,88.53,87.02,132,434
+Stain-diverse,88.53,88.01,177,281

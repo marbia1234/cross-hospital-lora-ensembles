@@ -1,0 +1,9 @@
+backbone,method,seed0,seed1,seed2
+Phikon,B4,4.31,4.65,3.91
+Phikon,Stain-diverse,3.31,3.31,3.02
+Phikon,B4 + norm,0.76,0.86,0.82
+Phikon,Stain-diverse + norm,0.77,0.85,0.94
+ImageNet ViT-B,B4,-4.24,2.41,-0.07
+ImageNet ViT-B,Stain-diverse,-0.52,1.37,2.37
+ImageNet ViT-B,B4 + norm,-1.45,-0.28,-0.67
+ImageNet ViT-B,Stain-diverse + norm,-1.11,-1.01,-0.14

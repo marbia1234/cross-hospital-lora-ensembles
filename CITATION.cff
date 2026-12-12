@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "When Does Self-Training Help Across Hospitals? Uncertainty-Guided LoRA Ensembles on Pathology and ImageNet Backbones"
+authors:
+  - family-names: Sohail
+    given-names: Marbia
+    affiliation: "SEECS, National University of Sciences and Technology (NUST), Islamabad"
+  - family-names: Bibi
+    given-names: Mubashra
+    affiliation: "SEECS, National University of Sciences and Technology (NUST), Islamabad"
+date-released: 2026-12-13
+license: MIT
+type: software

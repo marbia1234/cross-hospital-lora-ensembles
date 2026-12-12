@@ -1,0 +1,7 @@
+backbone,round,pseudo_labels,wrong_labels,round_precision_note
+ImageNet ViT-B,1,6000,91,98.5% correct
+ImageNet ViT-B,3,12000,796,
+ImageNet ViT-B,5,18000,1977,89.0% correct; 1964 tumours labelled normal
+Phikon,1,6000,7,
+Phikon,3,12000,22,
+Phikon,5,18000,80,99.6% correct; 63 tumours labelled normal

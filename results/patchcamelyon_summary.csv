@@ -1,0 +1,10 @@
+model,acc,tumour_recall,normal_recall,ece,refer_pct,acc_not_referred
+B0 baseline (ImageNet ViT-B),70.25,45.1,95.88,22.22,22.37,74.55
+B0 baseline + TTA,70.19,44.46,96.41,21.53,25.42,75.09
+"Final pipeline, no adaptation",82.7,66.38,99.33,11.87,17.05,87.97
+Final pipeline + TTA,83.05,67.09,99.31,11.51,17.52,88.4
+Self-trained on PCam (entropy; from final),87.1,75.59,98.83,9.49,10.74,90.47
+Self-trained on PCam (entropy; from final) + TTA,87.19,75.79,98.81,9.08,11.55,90.96
+Self-trained on PCam (entropy; from hospital-3 members),85.69,72.78,98.85,10.35,12.74,89.56
+Self-trained on PCam (entropy; from hospital-3 members) + TTA,85.97,73.27,98.91,9.72,13.89,90.4
+Self-trained on PCam (stain-view score; from final),88.69,79.0,98.57,8.14,10.01,91.97
